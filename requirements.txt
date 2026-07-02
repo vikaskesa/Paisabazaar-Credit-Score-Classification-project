@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+<<<<<<< HEAD
+gdown
+=======
+requests
+gdown
+>>>>>>> ff4ecc5 (Updated architecture and application)
